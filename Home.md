@@ -4,6 +4,6 @@
 
 ### [Initial Meeting Agenda](https://drive.google.com/file/d/1Gt6tOtSTrUaYkoYvJ8h4XgpAa3xH0l0S/view)
 
-### [Initial Meeting Nodes](https://docs.google.com/document/d/1zNaTT7SlVDlxVo58YCYUjPqc7koRCzBgNapxxqF3FX8/view)
+### [Initial Meeting Notes](https://docs.google.com/document/d/1zNaTT7SlVDlxVo58YCYUjPqc7koRCzBgNapxxqF3FX8/view)
 
 ### [Initial Meeting Recording](https://drive.google.com/file/d/1rl3gdBnYE3ODR9rGOpOzJfckA5snTDBC/view)
