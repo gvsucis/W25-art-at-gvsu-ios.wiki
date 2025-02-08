@@ -2,10 +2,17 @@
 
 ### [Jira](https://cis467capstoneimagesearch.atlassian.net/jira/software/projects/SCRUM/boards/1?cloudId=f05d03cf-5669-41ed-aa7b-f80a8b6612e5&atlOrigin=eyJpIjoiZWI4OWY3NDYwNTk0NDBmNGJlZWU4NjkzZDYwYzYzOTciLCJwIjoiaiJ9)
 
+## Meetings:
+
 ### [Initial Meeting Agenda](https://drive.google.com/file/d/1Gt6tOtSTrUaYkoYvJ8h4XgpAa3xH0l0S/view)
 
 ### [Initial Meeting Notes](https://docs.google.com/document/d/1zNaTT7SlVDlxVo58YCYUjPqc7koRCzBgNapxxqF3FX8/view)
 
 ### [Initial Meeting Recording](https://drive.google.com/file/d/1rl3gdBnYE3ODR9rGOpOzJfckA5snTDBC/view)
 
+## Feasibility Study:
+
 ### [Feasibility Study Presentation](https://docs.google.com/presentation/d/1USA-H-O4rVehMAc-FCOhUkyR_CbjOEQDZJL4nsY7T8s/edit?usp=sharing)
+
+## IP Waivers:
+[Francis Corona IP Waiver](https://docs.google.com/document/d/11pjtoQcDK49Gq8b4gBMn6Q-QebyPiaY9jOGzexhFc5g/export?format=pdf)
