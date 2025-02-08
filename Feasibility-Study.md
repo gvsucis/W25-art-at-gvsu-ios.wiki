@@ -1,6 +1,8 @@
 # Feasibility Study
 
-## Team AI Image Search  
+## Team AI Image Search 
+
+![Logo](https://drive.google.com/uc?export=view&id=1NzJ9Keod8McHsPO07wDJRukTQA36-nUP) 
 
 **Members:**  
 - Connor Ostrowski  
@@ -64,13 +66,22 @@ We have forked the original gvsu/art-at-gvsu-ios repository and now have a W25-a
 ## Software Organization  
 For the AI image search project, we will be adding a feature to the Art at GVSU iOS app that allows users to search for works of art based on keywords. Currently, the app contains the app model and SwiftUI. The app has a handful of tabs that allow users to view works of art. There is a Browse tab that displays featured pieces of art, allows the user to explore art in Augmented Reality, and allows users to browse different campuses for art. There is a tours tab that walks the user through a series of locations on a campus/building. The search tab allows users to find art based on the artwork name or artists’ name. The app also has a feature to use the camera on the user's phone to scan a QR code associated with every piece of art. The artwork is displayed with information about it including: Artists, Physical Description, Historical Context, Medium, Work Date, Location, Identifier, and Credit. The Art at GVSU model depends on its ArtGalleryClient to be responsible for the HTTP requests to the Art Gallery’s Collective Access API instance. There is also a server called art-at-gvsu-requests which is a collection of HTTP requests for the gallery’s REST API.
 
-![Image Description](https://drive.google.com/file/d/1frolEzJSGE-ePbEhJo4y-gkVEZ1dqPOC/view)
+![Figure 1. Art at GVSU App Structure](https://drive.google.com/uc?export=view&id=1frolEzJSGE-ePbEhJo4y-gkVEZ1dqPOC)
 
+**Figure 1. Art at GVSU App Structure**
 
 ---
 
 ## Software Installation  
 To install Art at GVSU app you make a pull request from the GitHub repository for either the IOS or Android version of the app. The app requires secret files to inorder to build the program.
+
+![Figure 2. Android App Downloaded](https://drive.google.com/uc?export=view&id=1gntdaitjEH2XbrUP2ONUz5IlPqCxn2yd)
+
+**Figure 2. Android App Downloaded**
+
+![Figure 3. iOS App Downloaded](https://drive.google.com/uc?export=view&id=1MKZHUdZX4GK6P4bO6cDBITeMzJVo1eeg)
+
+**Figure 3. iOS App Downloaded**
 
 ---
 
