@@ -56,9 +56,11 @@ Connor is excited to move forward with the project. There will be a lot of work 
 
 ## Update of Burndown Chart  
 
-**Add Image FIXXX**
+![image](https://github.com/user-attachments/assets/2d34898c-3198-4da3-b340-41f17cc136ae)
 
-**Add Paragraph FIXXX** 
+![image](https://github.com/user-attachments/assets/ae6aecdf-bba7-4c99-ac4d-a0b3ac43effb)
+
+
 
 ---
 
