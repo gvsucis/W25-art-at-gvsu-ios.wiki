@@ -12,7 +12,7 @@ Matthew’s goal for the sprint was to set up and create the vector database wit
 
 Francis’s goal for the first sprint was to become familiar with the artificial intelligence tools needed to complete the project. His goal was also to get a proof of concept working to see what was possible for the project.  
 
-**Ian FIXX**  
+Ian’s goal for the sprint was to evaluate possible ways for the AI assistant to differentiate between different types of artwork, whether it is a painting, photograph, or physical object. He also had to evaluate different AI models for image-matching effectiveness.
 
 Connor’s goal for sprint 1 was to explore the capabilities and features of Make.com. There were a handful of tasks that involved using Make.com to create scenarios. The most significant was implementing the OpenAI API key with Make.com so we could use it to prompt it for results.  
 
@@ -24,7 +24,7 @@ Matthew is feeling good about the group's progress through the first sprint. He 
 
 Francis is feeling okay about the group’s progress for the first sprint. It was important that the group took time to understand the tools and concepts involved in the project before jumping in. He believes that the AI image search project is headed in a productive direction for sprint two because of the research completed in sprint one. 
 
-**Ian FIXX** 
+Ian feels good about the current progress of the group for sprint one. He enjoyed the extra time spent during this sprint to familiarize himself with the AI systems and various strategies for identifying matching images. As a result of the work done in sprint one, he feels that the group is on track for success during sprint two.
 
 Connor has enjoyed the content that he has been able to learn so far. The group has taken some steps in the right direction to work towards our goal. These are a good step since the scenario Connor created using the Collective Access URL and OpenAI API to create some responses about artworks.  
 
@@ -36,7 +36,7 @@ For Matthew, the only problem that he encountered during this sprint occurred wh
 
 A problem that Francis encountered was storing images directly in the vector database. OpenAI does not support users uploading images in their vector database, so the group spent time working with Josiah Campbell to come up with a solution. Encoding the images in Base64 and uploading those encodings using an API allows the images to be stored in the vector database.  
 
-**Ian FIXX**
+For Ian, a problem that he encountered was in regard to returning appropriate art types from a given input image. It was initially planned to feed just an image into the AI for it to then return similar art, but he found that the AI does not know if the image is of a 2D piece of art or a 3D sculpture. The solution to this problem would be to include text metadata when communicating with the AI so that it knows the medium of the art and other relevant data such as dates and artists.
 
 Connor had some setbacks when the first scenario he created in Make.com did not save and it was lost. This was resolved and eventually helped Connor better understand how Make.com works and was able to make some improvements to the stack. Connor also ran into a hard time when creating the modules to create and parse a JSON from the Collective Access URL.  
 
@@ -48,7 +48,7 @@ Matthew feels confident with the overall progress of the group so far, and is lo
 
 Francis thought that the overall workload for the project was a lot but doable with proper time management and communication. The team decided to front-load the work on the first two sprints in anticipation of all the learning that needed to take place. Francis expects his workload to increase over the next sprint now that the team is applying more of the concepts we were learning in sprint one.  
 
-**Ian FIXX**
+Ian remains optimistic about meeting the project goals by the due date, confident that the current progress aligns with the timelines. He hopes that the project’s trajectory will maintain its forward momentum, ultimately leading to successful competition.
 
 Connor is excited to move forward with the project. There will be a lot of work to do for this project going forward. Connor’s next task involved creating a proof of concept with a small subset of images. This task will have numerous child tasks that it takes before it is completed and it will be how Connor spends a large amount of time.  
 
@@ -76,7 +76,7 @@ Matthew believes that the group has done a lot better with their communication t
 
 Francis believes that the team has done a great job structuring the beginning stages of the project and communicating what is and is not working with the team. Francis believes we all have a good understanding of each other’s strengths and weaknesses, and we are able to delegate work accordingly.
 
-**Ian FIXX** 
+Ian echoes the previous remarks regarding the improvement of collaboration amongst our team members. He agrees that communication has improved and despite everyone's busy work and school schedules, we have been able to regularly meet.
 
 Connor agrees that the team is working much better together. Communication has improved so that everyone can be more efficient. Connor would like to see people working together on tasks and everyone should feel comfortable to ask questions if they need clarification. The group has a lot ahead of us so it is important that everyone can contribute in a meaningful way.  
 
