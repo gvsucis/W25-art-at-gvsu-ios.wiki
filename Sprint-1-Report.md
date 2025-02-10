@@ -60,7 +60,13 @@ Connor is excited to move forward with the project. There will be a lot of work 
 
 ![image](https://github.com/user-attachments/assets/ae6aecdf-bba7-4c99-ac4d-a0b3ac43effb)
 
+The team worked hard to come up with tasks for sprint one. However, half of the team was not familiar with Jira so the accuracy of the task completion may not be accurate, they were still complete within the sprint 1 timeframe. The team also added an extra tag for tasks that was created, but ultimately were not completed and we felt were not necessary in the future. Looking forward there were a few tasks that were pushed into sprint to.
+* SCRUM-3: Generate a proof of concept using a small subset of images
+* SCREM-5: AI assistants being able to handle different artworks. 
 
+Blocked Tasks:
+* SCRUM-8: Use a vector database to store images
+Scrum 8 was blocked because we struggled to find a solution that allowed us to store images in the database that we needed.
 
 ---
 
