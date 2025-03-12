@@ -48,6 +48,8 @@ Connor is still hopeful that the project will be successful. The app development
 
 The team is continuing to work on resolving issues with Jira.
 
+![Screenshot 2025-03-12 at 4 57 59 PM](https://github.com/user-attachments/assets/f9bc682b-5405-49a0-a29a-88926ffdafd9)
+
 ## Teamwork Reflections (All of Us)
 
 Matthew feels confident in the team, he feels the team has done a better job of communicating their progress and their blocks. He feels that the team has also done a good job in breaking up the work evenly so that each member is making a significant contribution to the project. He feels that the team has gone a little quieter about progress over spring break but that was expected, as we come back and prepare to hit the project hard again as a team and ensure that progress is being made.
