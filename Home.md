@@ -16,4 +16,4 @@
 
 ## IP Waivers:
 [Francis Corona IP Waiver](https://docs.google.com/document/d/11pjtoQcDK49Gq8b4gBMn6Q-QebyPiaY9jOGzexhFc5g/export?format=pdf)
-[Matthew Isip IP Waiver}(https://docs.google.com/document/d/1rQFGGt0774okAKTwIlTv17Dmvux9W3N6Eu-2KTJUK_8/export?format=pdf)
+[Matthew Isip IP Waiver](https://docs.google.com/document/d/1rQFGGt0774okAKTwIlTv17Dmvux9W3N6Eu-2KTJUK_8/export?format=pdf)
