@@ -21,3 +21,5 @@
 
 [Ian Stewart IP Waiver](https://github.com/user-attachments/files/19395308/Intellectual.property.waiver.Confidentiality.Agreement.-.Ian.Stewart.pdf)
 
+[Connor Ostrowski IP Waiver] (https://docs.google.com/document/d/1FxjC7sAB4BspFVe-0a8syGxSfQt1NBvjaXeGFZt1rUQ/edit?tab=t.0)
+
