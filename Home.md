@@ -2,21 +2,21 @@
 
 [Link to Project Jira](https://cis467capstoneimagesearch.atlassian.net/jira/software/projects/SCRUM/boards/1?cloudId=f05d03cf-5669-41ed-aa7b-f80a8b6612e5&atlOrigin=eyJpIjoiZWI4OWY3NDYwNTk0NDBmNGJlZWU4NjkzZDYwYzYzOTciLCJwIjoiaiJ9)
 
-## Meetings:
+## Meetings
 
 * [Initial Meeting Agenda](https://drive.google.com/file/d/1Gt6tOtSTrUaYkoYvJ8h4XgpAa3xH0l0S/view)
 * [Initial Meeting Notes](https://docs.google.com/document/d/1zNaTT7SlVDlxVo58YCYUjPqc7koRCzBgNapxxqF3FX8/view)
 * [Initial Meeting Recording](https://drive.google.com/file/d/1rl3gdBnYE3ODR9rGOpOzJfckA5snTDBC/view)
 
-## Feasibility Study:
+## Feasibility Study
 
 * [Feasibility Study Presentation](https://docs.google.com/presentation/d/1USA-H-O4rVehMAc-FCOhUkyR_CbjOEQDZJL4nsY7T8s/edit?usp=sharing)
 * [Feasibility Study Wiki Page](https://github.com/gvsucis/W25-art-at-gvsu-ios/wiki/Feasibility-Study)
 
-## Poster:
+## Poster
 * [AI Image Search Capstone Poster](https://drive.google.com/file/d/1VThik3Rtbayi_V6xBT4ezbnX74p1ML92/view?usp=sharing)
 
-## Prospectus:
+## Prospectus
 * [Prospectus Wiki Page](https://github.com/gvsucis/W25-art-at-gvsu-ios/wiki/Prospectus)
 
 ## Sprint Reports/Presentations
@@ -26,7 +26,7 @@
 * [Sprint 4 Slides](https://github.com/gvsucis/W25-art-at-gvsu-ios/wiki/Sprint-4-Slides)
 * [Sprint 5 Report](https://github.com/gvsucis/W25-art-at-gvsu-ios/wiki/Sprint-5-Report)
 
-## IP Waivers:
+## IP Waivers
 * [Francis Corona IP Waiver](https://docs.google.com/document/d/11pjtoQcDK49Gq8b4gBMn6Q-QebyPiaY9jOGzexhFc5g/export?format=pdf)
 * [Matthew Isip IP Waiver](https://docs.google.com/document/d/1rQFGGt0774okAKTwIlTv17Dmvux9W3N6Eu-2KTJUK_8/export?format=pdf)
 * [Ian Stewart IP Waiver](https://github.com/user-attachments/files/19395308/Intellectual.property.waiver.Confidentiality.Agreement.-.Ian.Stewart.pdf)
