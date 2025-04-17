@@ -19,7 +19,7 @@
 ## Prospectus
 * [Prospectus Wiki Page](https://github.com/gvsucis/W25-art-at-gvsu-ios/wiki/Prospectus)
 
-## Sprint Reports/Presentations
+## Sprint Reports/Slides
 * [Sprint 1 Report](https://github.com/gvsucis/W25-art-at-gvsu-ios/wiki/Sprint-1-Report)
 * [Sprint 2 Slides](https://docs.google.com/presentation/d/1c9juVqZeKi397z46StPIjGoGONQw1jo1pUOUjsj0a3I/edit)
 * [Sprint 3 Report](https://github.com/gvsucis/W25-art-at-gvsu-ios/wiki/Sprint-3-Report)
