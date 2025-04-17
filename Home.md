@@ -14,7 +14,7 @@
 * [Feasibility Study Wiki Page](https://github.com/gvsucis/W25-art-at-gvsu-ios/wiki/Feasibility-Study)
 
 ## Poster
-* [AI Image Search Capstone Poster](https://drive.google.com/file/d/1VThik3Rtbayi_V6xBT4ezbnX74p1ML92/view?usp=sharing)
+* [Capstone Poster](https://github.com/gvsucis/W25-art-at-gvsu-ios/wiki/Poster)
 
 ## Prospectus
 * [Prospectus Wiki Page](https://github.com/gvsucis/W25-art-at-gvsu-ios/wiki/Prospectus)
