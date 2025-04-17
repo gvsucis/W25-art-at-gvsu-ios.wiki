@@ -24,9 +24,9 @@
 
 ## Sprint Reports/Presentations
 * [Sprint 1 Report](https://github.com/gvsucis/W25-art-at-gvsu-ios/wiki/Sprint-1-Report)
-* [Sprint 2 Slides](https://github.com/gvsucis/W25-art-at-gvsu-ios/wiki/Sprint-2-Slides)
+* [Sprint 2 Slides](https://docs.google.com/presentation/d/1c9juVqZeKi397z46StPIjGoGONQw1jo1pUOUjsj0a3I/edit)
 * [Sprint 3 Report](https://github.com/gvsucis/W25-art-at-gvsu-ios/wiki/Sprint-3-Report)
-* [Sprint 4 Slides](https://github.com/gvsucis/W25-art-at-gvsu-ios/wiki/Sprint-4-Slides)
+* [Sprint 4 Slides](https://docs.google.com/presentation/d/19aev_Q5Rw_lEqbnWGnQo-TJY4rWMVT3wghX74E8Nnmw/edit)
 * [Sprint 5 Report](https://github.com/gvsucis/W25-art-at-gvsu-ios/wiki/Sprint-5-Report)
 
 ## IP Waivers
