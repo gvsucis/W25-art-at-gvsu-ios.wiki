@@ -16,9 +16,6 @@
 * [Feasibility Study Presentation](https://docs.google.com/presentation/d/1USA-H-O4rVehMAc-FCOhUkyR_CbjOEQDZJL4nsY7T8s/edit?usp=sharing)
 * [Feasibility Study Wiki Page](https://github.com/gvsucis/W25-art-at-gvsu-ios/wiki/Feasibility-Study)
 
-## Poster
-* [Capstone Poster](https://github.com/gvsucis/W25-art-at-gvsu-ios/wiki/Poster)
-
 ## Prospectus
 * [Prospectus Wiki Page](https://github.com/gvsucis/W25-art-at-gvsu-ios/wiki/Prospectus)
 
@@ -28,6 +25,15 @@
 * [Sprint 3 Report](https://github.com/gvsucis/W25-art-at-gvsu-ios/wiki/Sprint-3-Report)
 * [Sprint 4 Slides](https://docs.google.com/presentation/d/19aev_Q5Rw_lEqbnWGnQo-TJY4rWMVT3wghX74E8Nnmw/edit)
 * [Sprint 5 Report](https://github.com/gvsucis/W25-art-at-gvsu-ios/wiki/Sprint-5-Report)
+
+## Poster
+* [Capstone Poster](https://github.com/gvsucis/W25-art-at-gvsu-ios/wiki/Poster)
+
+## Demo and Walkthrough Video
+* [Video Link](https://github.com/gvsucis/W25-art-at-gvsu-ios/wiki/Demo-and-Walkthrough-Video)
+
+## Final Report
+* [Report Wiki Page](https://github.com/gvsucis/W25-art-at-gvsu-ios/wiki/Final-Report)
 
 ## IP Waivers
 * [Francis Corona IP Waiver](https://docs.google.com/document/d/11pjtoQcDK49Gq8b4gBMn6Q-QebyPiaY9jOGzexhFc5g/export?format=pdf)
