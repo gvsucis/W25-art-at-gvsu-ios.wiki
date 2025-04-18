@@ -2,6 +2,8 @@
 
 [Link to Project Jira](https://cis467capstoneimagesearch.atlassian.net/jira/software/projects/SCRUM/boards/1?cloudId=f05d03cf-5669-41ed-aa7b-f80a8b6612e5&atlOrigin=eyJpIjoiZWI4OWY3NDYwNTk0NDBmNGJlZWU4NjkzZDYwYzYzOTciLCJwIjoiaiJ9)
 
+[Link to Signed Client Acceptance Agreement](https://github.com/gvsucis/W25-art-at-gvsu-ios/wiki/Client-Acceptance-Agreement)
+
 ## Meetings
 
 * [Initial Meeting Agenda](https://drive.google.com/file/d/1Gt6tOtSTrUaYkoYvJ8h4XgpAa3xH0l0S/view)
