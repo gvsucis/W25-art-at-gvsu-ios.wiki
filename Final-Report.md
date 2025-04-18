@@ -9,11 +9,44 @@ The Art at GVSU mobile application serves as a digital gateway to Grand Valley S
 ### AI Image Search
 Our feature is displayed next to the QR scan icon on the search tab of the mobile application, allowing users easy access (Figure 1). Once a user selects the AI Search feature, the camera becomes available for the user to take a picture of the desired art piece (Figure 2). From there, the user simply scans a piece of artwork located at GVSU.
 
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/edf5f7a9-8af0-4c1d-8260-35e5df9488cd"
+    alt="Figure 1"
+    width="300"
+  />&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+  <img
+    src="https://github.com/user-attachments/assets/51cdf795-ec8a-44ee-8244-95dca1d7fdc4"
+    alt="Figure 2"
+    width="300"
+  />
+</p>
+
+<p align="center">
+ <strong>Figure 1</strong>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<strong>Figure 2</strong>
+</p>
 
 After capturing an image with their phone, the photo is sent to generate vector embeddings using two models: CLIP and ResNet101. The embeddings are then processed by Facebook AI Similarity Search (FAISS), which was implemented to support local deployment of the app. A FastAPI web server returns JSON responses to the app.
 
 On the front end, the user can see the image they selected (Figure 3), in addition to several related pieces of artwork that the user is then able to select and view. When the user clicks a related image, the name of the artwork, the artist behind it, and other information are displayed (Figure 4).
-   
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/74bdb2d4-3554-4d64-8dc2-eb42bbf6bc7d"
+    alt="Figure 3"
+    width="300"
+  />&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+  <img
+    src="https://github.com/user-attachments/assets/9a2290ac-3911-4222-9aa3-575af2e83a0f"
+    alt="Figure 4"
+    width="300"
+  />
+</p>
+
+<p align="center">
+ <strong>Figure 3</strong>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<strong>Figure 4</strong>
+</p>
+
 Our project uses FastAPI to power a backend for our image search. Initially, the art database is uploaded and then processed using a combination of CLIP and ResNet101 to generate complex embeddings that represent both the visual and semantic traits of the artwork. These embeddings are stored in a local FAISS vector database, allowing for fast and efficient searching across thousands of images.
 
 
@@ -24,24 +57,24 @@ Through the implementation of our feature with the front end, we utilized pre-ex
 
 ### Software Engineering Code of Ethics and Professional Practice:
 
-2.03. Use the property of a client or employer only in ways properly authorized, and with the client’s or employer’s knowledge and consent.
-We followed this code in numerous ways. Our client was able to supply us with images from their art collection that they own. 
-3.02. Ensure proper and achievable goals and objectives for any project on which they work or propose
-We set goals at the beginning of the project with keeping in mind that we had to develop our skills in the areas of AI and app development. 
-4.03. Maintain professional objectivity with respect to any software or related documents they are asked to evaluate.
-We were able to have many productive discussions as a team and with our client which we centered around software development. 
-6.08. Take responsibility for detecting, correcting, and reporting errors in software and associated documents on which they work.
-All members were counted on and delivered when issues came up in software or other documents. 
-7.05. Give a fair hearing to the opinions, concerns, or complaints of a colleague.
-Every team member felt that they could give an opinion on topics and they would receive a fair hearing. 
-8.04. Improve their understanding of the software and related documents on which they work and of the environment in which they will be used.
-Each member gained valuable technical experience and improved their background knowledge of software development. 
+* 2.03. Use the property of a client or employer only in ways properly authorized, and with the client’s or employer’s knowledge and consent.
+  * We followed this code in numerous ways. Our client was able to supply us with images from their art collection that they own. 
+* 3.02. Ensure proper and achievable goals and objectives for any project on which they work or propose
+  * We set goals at the beginning of the project with keeping in mind that we had to develop our skills in the areas of AI and app development. 
+* 4.03. Maintain professional objectivity with respect to any software or related documents they are asked to evaluate.
+  * We were able to have many productive discussions as a team and with our client which we centered around software development. 
+* 6.08. Take responsibility for detecting, correcting, and reporting errors in software and associated documents on which they work.
+  * All members were counted on and delivered when issues came up in software or other documents. 
+* 7.05. Give a fair hearing to the opinions, concerns, or complaints of a colleague.
+  * Every team member felt that they could give an opinion on topics and they would receive a fair hearing. 
+* 8.04. Improve their understanding of the software and related documents on which they work and of the environment in which they will be used.
+  * Each member gained valuable technical experience and improved their background knowledge of software development. 
 
-Teamwork Reflection:
+### Teamwork Reflection:
 
 Matthew has learned a lot about the use of custom APIs and the use of AI assistants throughout this project. He has also learned a lot about what goes into project management and the relevance of scrums in completing tasks. He is proud of the way that the group was able to overcome challenges within the earlier sprints when searching for a model that would work for the group's case. The group stayed persistent and ultimately was able to deliver a product to the customer that they were satisfied with.
 
-Connor was able to gain valuable skills surrounding how models like ResNet and Clip work to create computer vision techniques. These helped us to identify and classify images that share common characteristics. Connor Was also able to gain experience with Vector Databases, like Pinecone. The databases store large arrays of data about an image, and sort them based on how similar the values are. 
+Connor was able to gain valuable skills surrounding how models like ResNet and Clip work to create computer vision techniques. These helped us to identify and classify images that share common characteristics. Connor was also able to gain experience with vector databases, like Pinecone. The databases store large arrays of data about an image, and sort them based on how similar the values are. 
 
 Francis Corona gained valuable experience throughout the AI Image Search project. He was able to learn new technologies such as vector databases and implementing AI strategies. He also gained experience working with existing code bases and with new programming languages such as Swift.
 
